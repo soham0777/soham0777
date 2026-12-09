@@ -23,7 +23,7 @@ B.Tech CSE (AI & ML), Sanjivani University, Kopargaon · Arduino UNO Q / Edge AI
 | 🔬 [**Semiconductor image restoration**](https://github.com/soham0777/KLA-Semiconductor-Image-Restoration) | A 20,897-parameter dual-branch model that restores 128×128 wafer-inspection images to 256×256, running on a plain CPU. SSIM 0.735 against 0.595 for the baseline. | **SEMICON India Hackathon 2026**, KLA problem statement |
 | 📏 [**HonestRuler**](https://github.com/soham0777/honest-ruler) · [try it](https://soham0777.github.io/honest-ruler/) | Measures objects in millimetres from a webcam and a sheet of A4, and gives every number an error bar. Runs in the browser. | Python + JS, tested on every push |
 | 🩹 [**DermaSense**](https://github.com/soham0777/dermasense-vishwakarma-2026) | A laser-written two-zone strip and a clip-on BLE reader that show when a wound dressing needs changing. | **Vishwakarma Awards 2026–27**, design stage |
-| 🤖 [**Sanjivani humanoid**](https://github.com/soham0777/Sanjivani-Humanoid-Robot) | An expressive robot head for autism-support research: ESP32, four servos with current-sensing stall protection, WebSocket control, 41 printable parts. | Built at the Tinkerers' Lab |
+| 🤖 [**Sanjivani humanoid**](https://github.com/soham0777/Sanjivani-Humanoid-Robot) | An expressive robot head for autism-support research: ESP32, four servos with current-sensing stall protection, WebSocket control. The printed head is the EZ-InMoov remix of Gaël Langevin's open-source InMoov. | Built at the Tinkerers' Lab |
 
 ## 🛠️ More builds
 
