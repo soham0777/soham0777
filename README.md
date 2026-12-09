@@ -25,6 +25,15 @@ B.Tech CSE (AI & ML), Sanjivani University, Kopargaon · Arduino UNO Q / Edge AI
 | 🩹 [**DermaSense**](https://github.com/soham0777/dermasense-vishwakarma-2026) | A laser-written two-zone strip and a clip-on BLE reader that show when a wound dressing needs changing. | **Vishwakarma Awards 2026–27**, design stage |
 | 🤖 [**Sanjivani humanoid**](https://github.com/soham0777/Sanjivani-Humanoid-Robot) | An expressive robot head for autism-support research: ESP32, four servos with current-sensing stall protection, WebSocket control. The printed head is the EZ-InMoov remix of Gaël Langevin's open-source InMoov. | Built at the Tinkerers' Lab |
 
+## 📸 From the bench
+
+<p align="center">
+<a href="https://github.com/soham0777/AquaSentinel"><img src="media/aquasentinel_live_model.jpg" width="32%" alt="The 1:5 live AquaSentinel model on the exhibition table at the AAKRUTI 2026 India Finale"></a>
+<a href="https://github.com/soham0777/AquaSentinel"><img src="media/aakruti_booth_team.jpg" width="32%" alt="Team Sanjivani Hero's Journey at the AquaSentinel booth, AAKRUTI 2026 India Finale"></a>
+<a href="https://github.com/soham0777/PID-Line-Follower-Robot"><img src="media/line_follower.jpg" width="32%" alt="The PID line follower with its 8-sensor IR bar lit, prepared for IIT Bombay Techfest"></a>
+<br><sub>AquaSentinel's 1:5 live model and our team at the AAKRUTI 2026 India Finale · the PID line follower before Techfest.</sub>
+</p>
+
 ## 🛠️ More builds
 
 [PID line follower](https://github.com/soham0777/PID-Line-Follower-Robot) (Robotech Innovator's design, prepared for IIT Bombay Techfest Meshmerize) ·
