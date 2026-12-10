@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Soham Kadu 👋
+<img src="media/banner.svg" width="100%" alt="Soham Kadu: AI and ML undergraduate building low-cost AI hardware for real problems in India. Patent pending 202611112743; AAKRUTI 2026 India Top 10 and Encouragement Award; HACK CORE 2026 Final 6 of 556; 330+ students trained in edge AI"/>
 
 **I build machines that sense something, decide on the spot, and act.**<br/>
 River sensors · robots · measurement tools · edge AI
@@ -8,7 +8,8 @@ River sensors · robots · measurement tools · edge AI
 B.Tech CSE (AI & ML), Sanjivani University, Kopargaon · Arduino UNO Q / Edge AI trainer, STEMLORE Innovators
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-soham--kadu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soham-kadu-)
-[![Portfolio](https://img.shields.io/badge/Portfolio-soham--kadu--portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://soham-kadu-portfolio.lovable.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-soham--kadu--portfolio-0a0f1a?style=for-the-badge&logo=googlechrome&logoColor=22d3ee)](https://soham-kadu-portfolio.lovable.app/)
+[![HonestRuler demo](https://img.shields.io/badge/Try-HonestRuler-0a0f1a?style=for-the-badge&logo=githubpages&logoColor=fbbf24)](https://soham0777.github.io/honest-ruler/)
 
 </div>
 
