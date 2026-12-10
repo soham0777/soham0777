@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="t d">
+  <title id="t">Soham Kadu</title>
+  <desc id="d">AI and ML undergraduate building low-cost AI hardware for real problems in India. Patent pending 202611112743; AAKRUTI 2026 India Top 10 and Encouragement Award; HACK CORE 2026 Final 6 of 556; 330+ students trained in edge AI.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.07"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.82" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ink" x1="0" x2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="380" rx="18"/></clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .trace { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 5s linear infinite; }
+      @keyframes draw { 0% { stroke-dashoffset: 1400; } 70% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; } }
+      .log { opacity: 0; animation: cycle 15s infinite; }
+      .l2 { animation-delay: 3s; } .l3 { animation-delay: 6s; } .l4 { animation-delay: 9s; } .l5 { animation-delay: 12s; }
+      @keyframes cycle { 0% { opacity: 0; } 2% { opacity: 1; } 18% { opacity: 1; } 20% { opacity: 0; } 100% { opacity: 0; } }
+      .led { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes pulse { 50% { opacity: 0.35; } }
+      @media (prefers-reduced-motion: reduce) {
+        .trace { animation: none; stroke-dashoffset: 0; }
+        .log, .led { animation: none; }
+        .l1 { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="#0a0f1a"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+    <rect width="1200" height="380" fill="url(#glow)"/>
+
+    <!-- PID step response: overshoot, ring down, settle -->
+    <path class="trace" filter="url(#soft)" fill="none" stroke="#22d3ee" stroke-width="2" stroke-opacity="0.75"
+      d="M0 340 H140 L160 262 C185 236 205 290 232 296 C258 302 276 276 302 280 C330 284 350 292 376 290 C410 287 440 289 480 289 H640 L660 324 C678 348 702 306 728 304 C752 302 770 314 794 312 C830 309 870 310 1200 310"/>
+
+    <!-- Left: who and what -->
+    <text class="mono" x="56" y="70" font-size="15" fill="#22d3ee" letter-spacing="1.5">// AI &amp; ML UNDERGRADUATE · EDGE AI · ROBOTICS · CAD</text>
+    <text class="sans" x="54" y="136" font-size="62" font-weight="800" fill="#eef4fb" letter-spacing="-1">Soham Kadu</text>
+    <text class="sans" x="56" y="180" font-size="24" font-weight="600" fill="url(#ink)">I build low-cost AI hardware for real problems in India.</text>
+
+    <g class="mono" font-size="16">
+      <text x="56" y="226"><tspan fill="#fbbf24">soham@bench</tspan><tspan fill="#64748b">:~$ </tspan></text>
+      <g fill="#cbd5e1">
+        <text class="log l1" x="210" y="226">modelling a 66-part river float in SOLIDWORKS</text>
+        <text class="log l2" x="210" y="226">writing ESP32 firmware with stall protection</text>
+        <text class="log l3" x="210" y="226">explaining a yield gain with XGBoost + SHAP</text>
+        <text class="log l4" x="210" y="226">restoring wafer images at 2 ms on a CPU</text>
+        <text class="log l5" x="210" y="226">teaching edge AI on the Arduino UNO Q</text>
+      </g>
+    </g>
+
+    <!-- Right: readouts -->
+    <g class="mono">
+      <g transform="translate(812 52)">
+        <rect width="336" height="58" rx="10" fill="#0f1626" stroke="#1e293b"/>
+        <circle class="led" cx="20" cy="20" r="4" fill="#fbbf24"/>
+        <text x="34" y="24" font-size="11" fill="#fbbf24" letter-spacing="1.5">CH1 · PATENT PENDING</text>
+        <text x="18" y="46" font-size="17" fill="#eef4fb" font-weight="600">App. 202611112743</text>
+      </g>
+      <g transform="translate(812 122)">
+        <rect width="336" height="58" rx="10" fill="#0f1626" stroke="#1e293b"/>
+        <circle class="led" cx="20" cy="20" r="4" fill="#fbbf24"/>
+        <text x="34" y="24" font-size="11" fill="#fbbf24" letter-spacing="1.5">CH2 · AAKRUTI 2026 · DASSAULT</text>
+        <text x="18" y="46" font-size="17" fill="#eef4fb" font-weight="600">India Top 10 · Encouragement</text>
+      </g>
+      <g transform="translate(812 192)">
+        <rect width="336" height="58" rx="10" fill="#0f1626" stroke="#1e293b"/>
+        <circle class="led" cx="20" cy="20" r="4" fill="#fbbf24"/>
+        <text x="34" y="24" font-size="11" fill="#fbbf24" letter-spacing="1.5">CH3 · HACK CORE 2026 · IIT ROPAR</text>
+        <text x="18" y="46" font-size="17" fill="#eef4fb" font-weight="600">Final 6 of 556</text>
+      </g>
+      <g transform="translate(812 262)">
+        <rect width="336" height="58" rx="10" fill="#0f1626" stroke="#1e293b"/>
+        <circle class="led" cx="20" cy="20" r="4" fill="#fbbf24"/>
+        <text x="34" y="24" font-size="11" fill="#fbbf24" letter-spacing="1.5">CH4 · EDGE AI TRAINER</text>
+        <text x="18" y="46" font-size="17" fill="#eef4fb" font-weight="600">330+ students · Arduino UNO Q</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="18" fill="none" stroke="#1e293b"/>
+</svg>
