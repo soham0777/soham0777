@@ -7,6 +7,7 @@ River sensors · robots · measurement tools · edge AI
 
 B.Tech CSE (AI & ML), Sanjivani University, Kopargaon · Arduino UNO Q / Edge AI trainer, STEMLORE Innovators
 
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--2791--8755-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0009-2791-8755)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-soham--kadu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soham-kadu-)
 [![Portfolio](https://img.shields.io/badge/Portfolio-soham--kadu--portfolio-0a0f1a?style=for-the-badge&logo=googlechrome&logoColor=22d3ee)](https://soham-kadu-portfolio.lovable.app/)
 [![HonestRuler demo](https://img.shields.io/badge/Try-HonestRuler-0a0f1a?style=for-the-badge&logo=githubpages&logoColor=fbbf24)](https://soham0777.github.io/honest-ruler/)
