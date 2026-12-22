@@ -3,7 +3,7 @@
 <img src="media/banner.svg" width="100%" alt="Soham Kadu: AI and ML undergraduate building low-cost AI hardware for real problems in India. Patent pending 202611112743; AAKRUTI 2026 India Top 10 and Encouragement Award; HACK CORE 2026 Final 6 of 556; 330+ students trained in edge AI"/>
 
 **I build machines that sense something, decide on the spot, and act.**<br/>
-River sensors · robots · measurement tools · edge AI
+Environmental sensors · robots · measurement tools · edge AI
 
 B.Tech CSE (AI & ML), Sanjivani University, Kopargaon · Arduino UNO Q / Edge AI trainer, STEMLORE Innovators
 
@@ -20,7 +20,7 @@ B.Tech CSE (AI & ML), Sanjivani University, Kopargaon · Arduino UNO Q / Edge AI
 
 | Project | What it does | Outcome |
 |---|---|---|
-| 🌊 [**AquaSentinel**](https://github.com/soham0777/AquaSentinel) · [site](https://soham0777.github.io/AquaSentinel/) | A river-pollution early-warning float. Seven sensors read the water every 15 minutes, and a Raspberry Pi decides when to raise the alarm and bottle a sample. 66-part SOLIDWORKS design, 13 boards, working 1:5 prototype; detection validated in simulation, river trials next. | **Dassault Systèmes AAKRUTI 2026**: Top 10 of 2,443 teams, Encouragement Award at the India Geo Finale. I led the team. |
+| 🌊 **AquaSentinel** | Environmental monitoring project (technical details withheld pending patent filing). | **Dassault Systèmes AAKRUTI 2026**: Top 10 of 2,443 teams, Encouragement Award at the India Geo Finale. I led the team. |
 | 🌾 [**AgriAttribute AI**](https://github.com/soham0777/hack-core-ps07-agriattribute) | How much of a crop's yield came from a biological product, and how much from weather and soil: XGBoost + SHAP with a counterfactual (AIPW) estimate, in a Streamlit app. | **HACK CORE 2026** (ANNAM.AI, IIT Ropar): Team BHOOMI, Final 6 among 556 applications. Team lead, ML architecture. |
 | 🔬 [**Semiconductor image restoration**](https://github.com/soham0777/KLA-Semiconductor-Image-Restoration) | A 20,897-parameter **NumPy/SciPy** dual-branch model that restores 128×128 wafer-inspection images to 256×256 in 2.00 ms on CPU. SSIM 0.735 against 0.595 for the baseline CNN. | **SEMICON India Hackathon 2026**, KLA problem statement |
 | 👓 [**Integrated Optical Visor**](https://github.com/soham0777/inventx-2026-iit-jammu-journey) · [the story](https://soham0777.github.io/inventx-2026-iit-jammu-journey/) | A prescription lens that lives inside a motorcycle helmet, built in six weeks with Gurneet Kaur and Kushal Singh. We surveyed 114 riders, got a Grade F at the Week 4 jury, and rebuilt the optics in Python. | **InventX 2026, IIT Jammu**: provisional patent 202611112743 |
@@ -31,10 +31,8 @@ B.Tech CSE (AI & ML), Sanjivani University, Kopargaon · Arduino UNO Q / Edge AI
 ## 📸 From the bench
 
 <p align="center">
-<a href="https://github.com/soham0777/AquaSentinel"><img src="media/aquasentinel_live_model.jpg" width="32%" alt="The 1:5 live AquaSentinel model on the exhibition table at the AAKRUTI 2026 India Finale"></a>
-<a href="https://github.com/soham0777/AquaSentinel"><img src="media/aakruti_booth_team.jpg" width="32%" alt="Team Sanjivani Hero's Journey at the AquaSentinel booth, AAKRUTI 2026 India Finale"></a>
-<a href="https://github.com/soham0777/PID-Line-Follower-Robot"><img src="media/line_follower.jpg" width="32%" alt="The PID line follower with its 8-sensor IR bar lit, prepared for IIT Bombay Techfest"></a>
-<br><sub>AquaSentinel's 1:5 live model and our team at the AAKRUTI 2026 India Finale · the PID line follower before Techfest.</sub>
+<a href="https://github.com/soham0777/PID-Line-Follower-Robot"><img src="media/line_follower.jpg" width="45%" alt="The PID line follower with its 8-sensor IR bar lit, prepared for IIT Bombay Techfest"></a>
+<br><sub>The PID line follower before IIT Bombay Techfest.</sub>
 </p>
 
 ## 🛠️ More builds
@@ -71,4 +69,4 @@ B.Tech CSE (AI & ML), Sanjivani University, Kopargaon · Arduino UNO Q / Edge AI
 
 ---
 
-<div align="center"><sub>Most of my projects start with a practical question: why is a river tested once a month when a spill lasts a few hours?</sub></div>
+<div align="center"><sub>Most of my projects start with a practical question: how can low-cost AI hardware solve real-world problems?</sub></div>
